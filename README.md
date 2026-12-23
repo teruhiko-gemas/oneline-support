@@ -2,6 +2,6 @@
 
 App Store 向けのサポートページとプライバシーポリシーです。
 
-- https://future-hiroki-misawa.github.io/oneline-support/
-- https://future-hiroki-misawa.github.io/oneline-support/support.html
-- https://future-hiroki-misawa.github.io/oneline-support/privacy-policy.html
+- https://teruhiko-gemas.github.io/oneline-support/
+- https://teruhiko-gemas.github.io/oneline-support/support.html
+- https://teruhiko-gemas.github.io/oneline-support/privacy-policy.html
